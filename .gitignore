@@ -1,2 +1,20 @@
+# Legacy
 /example/
 /backup/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (for local linting tools)
+node_modules/
+
+# Temporary files
+/tmp/
